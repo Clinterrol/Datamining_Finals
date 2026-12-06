@@ -1,0 +1,4 @@
+Model,Accuracy,Precision(macro),Recall(macro),F1(macro),CV F1(5-fold)
+Decision Tree,0.754,0.737,0.777,0.739,0.735
+Random Forest,0.752,0.734,0.772,0.736,0.74
+Logistic Regression,0.781,0.754,0.789,0.762,0.744
